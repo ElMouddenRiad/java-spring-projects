@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+	<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+	<h1 th:text="${title}"></h1>
+	
+	<table class="data-table">
+		<tr><th>Propriété</th><th>Valeur</th></tr>
+		
+		<tr>
+			<td>Nom de l'application</td>
+			<td th:text="${ properties.name }"></td>
+		</tr>
+		<tr>
+			<td>Chemin du contexte</td>
+			<td th:text="${ properties.path }"></td>
+		</tr>
+		<tr>
+			<td>N° de port</td>
+			<td th:text="${ properties.port }"></td>
+		</tr>
+		<tr>
+			<td>Nom de la source de données</td>
+			<td th:text="${ properties.dsName }"></td>
+		</tr>
+		<tr>
+			<td>Driver</td>
+			<td th:text="${ properties.dsDriver }"></td>
+		</tr>
+		<tr>
+			<td>Utilisateur</td>
+			<td th:text="${ properties.dsUser }"></td>
+		</tr>
+		<tr>
+			<td>Mot de passe</td>
+			<td th:text="${ properties.dsPassword }"></td>
+		</tr>
+		<tr>
+			<td>Utilisateur Système</td>
+			<td th:text="${ properties.userName }"></td>
+		</tr>
+		<tr>
+			<td>Nom du JDK</td>
+			<td th:text="${ properties.javaName }"></td>
+		</tr>
+		<tr>
+			<td>Java Home</td>
+			<td th:text="${ properties.javaHome }"></td>
+		</tr>
+		<tr>
+			<td>JRE</td>
+			<td th:text="${ properties.jre }"></td>
+		</tr>
+		<tr>
+			<td>Version de Java</td>
+			<td th:text="${ properties.javaVersion}"></td>
+		</tr>
+		<tr>
+			<td>date de la version Version</td>
+			<td th:text="${ properties.javaVersionDate}"></td>
+		</tr>
+		<tr>
+			<td>Editeur</td>
+			<td th:text="${ properties.javaVendor}"></td>
+		</tr>
+	</table>
+</body>
+</html>

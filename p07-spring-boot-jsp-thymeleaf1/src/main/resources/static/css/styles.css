@@ -1,0 +1,16 @@
+.data-table{
+	width: 80%;
+	margin-left: auto;
+	margin-right: auto;
+	border: 1px solid gray;
+	border-collapse: collapse;
+	font-family: 'Segoe UI';
+}
+
+.data-table th {
+	background-color: beige;
+}
+
+.data-table td{
+	padding : 5px;
+}
